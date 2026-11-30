@@ -1,0 +1,20 @@
+{
+  "protocol": "appso-v2",
+  "status": "review",
+  "errors": 0,
+  "warnings": 1,
+  "findings": [
+    {
+      "level": "warning",
+      "code": "image.local_upload",
+      "source": "html",
+      "line": 7,
+      "fix": "从预览页复制后核对图片，缺图时从微信素材库插入。"
+    }
+  ],
+  "manual": [
+    "数字、引语和亲历逐项对回原始材料。",
+    "确认图片及转载授权，处理截图里的姓名、头像和账号。",
+    "作者在手机草稿预览核对深浅色、图片、出处和两种封面裁切，再决定发布。"
+  ]
+}
