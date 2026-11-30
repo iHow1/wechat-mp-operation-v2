@@ -2,10 +2,9 @@
 
 把一段聊天、一张截图或半篇稿子交给助手，拿回标题、摘要和能粘进公众号草稿箱的正文。已有定稿，也可以只排版。
 
-<p>
-  <img src="assets/01-cover.png" width="46%" alt="微信浅色与深色阅读效果对照">
-  <img src="assets/03-preview.png" width="46%" alt="把本地截图放进预览页，再复制到公众号草稿箱">
-</p>
+![微信浅色与深色排版对照、写稿规则和离线自检示例](assets/showcase-v2.png)
+
+运行图中的 Gate 时，请传入排版后生成的 `article.html`。下方方式 B 的两条 Python 命令可以直接试跑。
 
 ## 30 秒上手
 
